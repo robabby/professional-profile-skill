@@ -6,7 +6,7 @@
 - LinkedIn: https://www.linkedin.com/in/robabby/
 - Website: https://robabby.com
 - Phone: (847) 530-9319
-- Location: 20 Bowline Ct, Bellingham, WA, 98229
+- Location: Bellingham, WA
 
 ## Professional Summary
 Frontend Engineer with 15 years of experience designing and scaling intuitive, performant, and accessible web applications. Experienced in React, TypeScript, User Experience and modern design systems—driving UI consistency and cross-team collaboration at scale—and I'm seeking Senior Frontend Product Engineer roles.
